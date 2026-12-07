@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Antifraud Academy для iGaming — теория, практика, схемы и операционные сценарии для доказуемых решений.">
+  <meta name="theme-color" content="#0c1422">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-WdoIgl1bbwjpY0xKSNi9e8HOrfSpDdqoLn5I2IQvyb4='; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Antifraud Academy для iGaming</title>
+  <script>try{const theme=localStorage.getItem("sentinel-theme");document.documentElement.dataset.theme=theme==="light"?"light":"dark"}catch(_){document.documentElement.dataset.theme="dark"}</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="site-header" id="top">
+    <a class="brand" href="#overview" aria-label="Antifraud Academy — на главную"><span class="brand-mark" aria-hidden="true">A</span><span>ANTIFRAUD<small>Academy · iGaming</small></span></a>
+    <button class="menu-toggle icon-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+      <a href="#program">Программа</a><a href="#simulator">Тренажёр</a><a href="#schemes">Схемы</a><a href="#approaches">Подходы</a><a href="#sql-lab">SQL Lab</a><a href="#interview">Собеседование</a><a href="#metrics">Метрики</a><a href="#library">Библиотека</a>
+    </nav>
+    <button class="theme-toggle icon-button" id="themeToggle" type="button" aria-label="Включить светлую тему" title="Переключить тему"><span aria-hidden="true">☼</span></button>
+    <a class="continue-link" href="#program"><span class="header-progress"><span id="headerProgress">0</span>%</span><span>Продолжить</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero section narrow" id="overview" aria-labelledby="hero-title">
+      <p class="eyebrow"><span class="status-dot"></span> Открытая учебная программа</p>
+      <h1 id="hero-title">Antifraud Academy<br>для iGaming</h1>
+      <p class="hero-lead">От первого сигнала до решения, которое выдержит проверку. Теория, синтетические расследования и рабочие схемы — без обещаний лёгкого результата.</p>
+      <p class="hero-meta">10 модулей <span>·</span> 35+ тем <span>·</span> 7 кейсов <span>·</span> ≈10 часов</p>
+      <div class="button-row"><a class="button primary" href="#program">Начать обучение <span aria-hidden="true">→</span></a><a class="button secondary" href="#simulator">Открыть тренажёр</a><a class="button secondary" href="#sql-lab">Практика SQL</a><a class="button secondary" href="#interview">Mock interview</a></div>
+      <div class="progress-card"><div><span class="eyebrow">Ваш прогресс</span><strong><span id="completedModulesHero">0</span> из 10 модулей</strong></div><div class="progress-track" aria-hidden="true"><span id="heroProgressBar"></span></div><p>Отметки и ответы сохраняются только в этом браузере.</p></div>
+    </section>
+
+    <section class="section narrow program" id="program" aria-labelledby="program-title">
+      <div class="section-heading"><p class="eyebrow">01 / Учебная программа</p><h2 id="program-title">От основ риска<br>к управлению контролями</h2><p>Каждый модуль содержит теорию, практическое задание и вопросы для самопроверки.</p></div>
+      <div class="progress-summary"><div><strong><span id="completedModules">0</span><small>/ 10 модулей</small></strong><button class="text-button" id="resetProgress" type="button">Сбросить прогресс</button></div><div class="progress-track"><span id="moduleProgressBar"></span></div></div>
+      <div class="module-list" id="moduleList"></div>
+    </section>
+
+    <section class="section simulator" id="simulator" aria-labelledby="simulator-title">
+      <div class="section-heading split"><div><p class="eyebrow">02 / Тренажёр</p><h2 id="simulator-title">Решение начинается с контекста</h2><p>Семь синтетических кейсов. Выберите меру и обязательный следующий шаг, затем сравните рассуждение с разбором.</p></div><div class="case-score"><span class="eyebrow">Решено кейсов</span><strong><span id="solvedCases">0</span> / 7</strong><button class="text-button" id="resetCases" type="button">Сбросить результаты</button></div></div>
+      <div class="case-tabs" id="caseTabs" role="tablist" aria-label="Учебные кейсы"></div>
+      <article class="case-workspace" id="caseWorkspace" role="tabpanel" aria-labelledby="caseTab-0"></article>
+    </section>
+
+    <section class="section schemes" id="schemes" aria-labelledby="schemes-title">
+      <div class="section-heading split"><div><p class="eyebrow">03 / Карты обучения</p><h2 id="schemes-title">Система вместо набора сигналов</h2></div><p>Шесть карт связывают развитие навыков, путь игрока, доказательства и операционный контроль.</p></div>
+      <div class="tab-bar map-tabs" id="mapTabs" role="tablist" aria-label="Карты обучения"></div>
+      <div class="map-panel" id="mapPanel" role="tabpanel"></div>
+      <div class="map-links"><span>Применить карту на практике:</span><a class="button secondary" href="#sql-lab">Открыть SQL Lab →</a><a class="button secondary" href="#interview">Проверить себя на собеседовании →</a></div>
+
+      <div class="operations" id="playbooks">
+        <div class="section-heading split"><div><p class="eyebrow">04 / Operational playbooks</p><h2>От триггера к доказуемому исходу</h2></div><p>Сначала изучите обобщённую админ-панель, затем пройдите сценарий. Все игроки, события и идентификаторы вымышлены.</p></div>
+
+        <section class="admin-mock" aria-labelledby="admin-title">
+          <div class="admin-top"><div><p class="eyebrow">Учебная админ-панель</p><h3 id="admin-title">Multi-account search</h3></div><span class="synthetic-badge">Обобщённый интерфейс · синтетические данные</span></div>
+          <form class="player-search" id="playerSearch"><label for="playerQuery">Поиск по Player ID</label><div><input id="playerQuery" type="search" value="PL-1042" autocomplete="off" spellcheck="false"><button class="button primary" type="submit">Найти</button></div><p id="searchStatus" class="field-note" role="status">Найдено 5 синтетических связанных профилей.</p></form>
+          <div class="admin-shell">
+            <nav class="admin-nav" aria-label="Разделы профиля"><button class="active" type="button">Player profile</button><button type="button">Sessions</button><button type="button">Devices</button><button type="button">Payments</button><button type="button">Bonus history</button><button type="button">Game rounds</button><button type="button">Linked accounts</button><button type="button">Cases &amp; Audit log</button></nav>
+            <div class="admin-results"><div class="table-caption"><strong>Связанные игроки</strong><span>5 записей</span></div><div class="table-scroll"><table><thead><tr><th>Player</th><th>Связь</th><th>Независимые сигналы</th><th>Статус</th></tr></thead><tbody id="playerRows"></tbody></table></div><p class="admin-warning"><strong>IP, device и VPN — только гипотеза.</strong> Совпадение атрибута не доказывает единый контроль или нарушение.</p></div>
+            <aside class="player-detail" id="playerDetail" aria-live="polite"></aside>
+          </div>
+        </section>
+
+        <div class="tab-bar playbook-tabs" id="playbookTabs" role="tablist" aria-label="Операционные сценарии"></div>
+        <div class="playbook-workspace" id="playbookWorkspace" role="tabpanel"></div>
+      </div>
+
+      <div class="case-note"><div><p class="eyebrow">Audit-ready template</p><h3>Заметка, которой можно доверять</h3><p>Скопируйте шаблон и замените поля фактами. Не вставляйте персональные данные в учебную среду.</p><button class="button secondary" id="copyNote" type="button">Копировать шаблон</button></div><pre id="caseNote">CASE ID: [идентификатор]
+EVENT TIME / TZ: [время события и часовой пояс]
+ALERT: [правило, версия, источник]
+HYPOTHESIS: [проверяемая гипотеза]
+FACTS: [наблюдения и ссылки на доказательства]
+ALTERNATIVES: [альтернативные объяснения]
+DECISION: [мера, основание, срок пересмотра]
+NEXT STEP / OWNER: [действие, владелец, SLA]
+OUTCOME LABEL: [отложенный подтверждённый исход]</pre></div>
+    </section>
+
+    <section class="section approaches" id="approaches" aria-labelledby="approaches-title">
+      <div class="section-heading split"><div><p class="eyebrow">05 / Подходы к antifraud</p><h2 id="approaches-title">Разные задачи — разные инструменты</h2></div><p>Выберите подход, чтобы сравнить данные, стоимость внедрения и ограничения. Ни один метод не заменяет проверяемое расследование.</p></div>
+      <div class="approach-cards" id="approachTabs" role="tablist" aria-label="Antifraud-подходы"></div>
+      <div class="approach-detail" id="approachPanel" role="tabpanel"></div>
+      <section class="hybrid-scheme" aria-labelledby="hybrid-title"><div class="subsection-heading"><p class="eyebrow">Гибридная схема</p><h3 id="hybrid-title">Слои усиливают друг друга</h3></div><ol class="hybrid-layers"><li><span>01</span><b>События и качество данных</b><small>Event time, IDs, версии правил</small></li><li><span>02</span><b>Rules + velocity</b><small>Прозрачные ограничения и триаж</small></li><li><span>03</span><b>Graph + ML + anomaly</b><small>Приоритет и следующий шаг</small></li><li><span>04</span><b>Manual Ops / QA</b><small>Факты, альтернативы, решение</small></li><li><span>05</span><b>Outcome и control change</b><small>Метки, оценка, версия контроля</small></li></ol><aside class="evidence-callout"><strong>Score ≠ основание санкции</strong><p>Score, cluster и anomaly помогают выбрать следующий шаг, но санкция требует правила, проверяемых фактов и рассмотренных альтернатив. Один источник нельзя многократно засчитывать как независимые доказательства.</p></aside></section>
+      <section class="tool-matrix-section" aria-labelledby="tools-title"><div class="subsection-heading split"><div><p class="eyebrow">Учебная матрица инструментов</p><h3 id="tools-title">Что изучать для направления</h3></div><p>Это ориентир для учебного плана, не отраслевой стандарт и не требование каждой вакансии.</p></div><div class="tool-direction-tabs" id="toolDirectionTabs" role="tablist" aria-label="Направления antifraud"></div><div class="tool-matrix-wrap" id="toolMatrix" role="tabpanel"></div><div class="level-legend"><span><i class="level-dot core"></i><b>Core</b> — базовая рабочая компетенция</span><span><i class="level-dot useful"></i><b>Useful</b> — регулярно помогает</span><span><i class="level-dot plus"></i><b>Plus</b> — преимущество, не обязательность</span><span><i class="level-dot context"></i><b>Context</b> — понимать возможности и границы</span></div></section>
+    </section>
+
+    <section class="section sql-lab" id="sql-lab" aria-labelledby="sql-title">
+      <div class="section-heading split"><div><p class="eyebrow">06 / SQL Lab</p><h2 id="sql-title">Проверить гипотезу данными</h2></div><p>Четыре эталонных запроса с синтетическими таблицами. SQL доступен только для чтения и копирования.</p></div>
+      <div class="sql-tabs" id="sqlTabs" role="tablist" aria-label="Задачи SQL"></div>
+      <div class="sql-workspace" id="sqlWorkspace" role="tabpanel"></div>
+    </section>
+
+    <section class="section interview" id="interview" aria-labelledby="interview-title">
+      <div class="section-heading split"><div><p class="eyebrow">07 / Вопросы для собеседования</p><h2 id="interview-title">Объяснить решение, а не назвать термин</h2></div><p>24 вопроса с эталонными ответами и критериями оценки. Сильный ответ опирается на контекст, данные и границы полномочий.</p></div>
+      <div class="interview-progress"><div><strong><span id="interviewReviewed">0</span> / 24</strong><span>оценено в mock interview</span></div><div><strong id="interviewAverage">—</strong><span>средняя самооценка</span></div><button class="text-button" id="resetInterview" type="button">Сбросить историю</button></div>
+      <div class="interview-filters"><div><span class="filter-label">Уровень</span><div class="filter-buttons" id="levelFilters" aria-label="Фильтр по уровню"></div></div><div><span class="filter-label">Категория</span><div class="filter-buttons" id="categoryFilters" aria-label="Фильтр по категории"></div></div></div>
+      <p class="interview-count" id="interviewCount" role="status"></p>
+      <div class="interview-layout"><div class="question-list" id="questionList"></div><aside class="mock-panel" aria-labelledby="mock-title"><p class="eyebrow">Тренировка ответа</p><h3 id="mock-title">Mock interview</h3><p>Случайный вопрос из текущего фильтра и три минуты на устный ответ.</p><div class="mock-question" id="mockQuestion"><p>Нажмите «Новый вопрос», когда будете готовы.</p></div><div class="mock-timer" id="mockTimer" role="timer" aria-live="off">03:00</div><div class="mock-actions"><button class="button primary" id="newMock" type="button">Новый вопрос</button><button class="button secondary" id="readyMock" type="button" disabled>Ответ готов</button><button class="button secondary" id="skipMock" type="button" disabled>Пропустить</button></div><div class="mock-review" id="mockReview" hidden></div><div class="mock-history"><h4>Последние попытки</h4><ol id="mockHistory"></ol></div></aside></div>
+    </section>
+
+    <section class="section metrics" id="metrics" aria-labelledby="metrics-title">
+      <div class="section-heading split"><div><p class="eyebrow">05 / Метрики и формулы</p><h2 id="metrics-title">Измерять без иллюзии точности</h2></div><p>Любая цифра требует определения окна, cohort и знаменателя. Недавние cohort ещё не созрели для поздних меток.</p></div>
+      <div class="metric-grid" id="metricGrid"></div>
+      <div class="method-note"><strong>Прежде чем сравнивать</strong><p><b>Event time</b> относит событие ко времени операции; <b>cohort</b> группирует объекты по общему периоду. Уточняйте <b>count</b> или <b>value</b> и знаменатель. <b>Delayed labels</b> требуют окна созревания и сопоставимых срезов.</p></div>
+      <div class="calculators">
+        <article class="calculator"><div class="calc-head"><span class="eyebrow">Lab 01</span><h3>Confusion matrix</h3><p>Оцените классификатор на размеченной выборке. Нулевой знаменатель не превращайте в ноль.</p></div><form id="confusionForm"><div class="input-grid"><label>TP — верный fraud<input type="number" id="tp" min="0" step="1" value="80" required></label><label>FP — ложный fraud<input type="number" id="fp" min="0" step="1" value="120" required></label><label>FN — пропущенный fraud<input type="number" id="fn" min="0" step="1" value="20" required></label><label>TN — верный не-fraud<input type="number" id="tn" min="0" step="1" value="9780" required></label></div><button class="button primary" type="submit">Рассчитать</button><p class="form-error" id="confusionError" role="alert"></p></form><dl class="calc-results" id="confusionResults" aria-live="polite"></dl></article>
+        <article class="calculator"><div class="calc-head"><span class="eyebrow">Lab 02</span><h3>Card scheme lab</h3><p>Учебный расчёт по указанной редакции, а не определение фактического статуса merchant.</p></div><div class="lab-tabs" role="tablist" aria-label="Карточная система"><button id="visaTab" class="active" type="button" role="tab" aria-selected="true" aria-controls="visaPanel" tabindex="0">Visa VAMP</button><button id="mcTab" type="button" role="tab" aria-selected="false" aria-controls="mcPanel" tabindex="-1">Mastercard CTR</button></div><div id="visaPanel" role="tabpanel" aria-labelledby="visaTab"><form id="visaForm"><div class="input-grid three"><label>TC40 — fraud<input type="number" id="tc40" min="0" step="1" value="150" required></label><label>TC15 — disputes<input type="number" id="tc15" min="0" step="1" value="60" required></label><label>TC05 — transactions<input type="number" id="tc05" min="1" step="1" value="12000" required></label></div><button class="button primary" type="submit">Проверить условия</button><p class="form-error" id="visaError" role="alert"></p></form><div id="visaResult" class="scheme-result" aria-live="polite"></div><p class="rule-note">AP / Canada / EU / US · с 01.04.2026: excessive требует <b>ratio ≥ 1,5% И count ≥ 1500</b>. Проверяйте действующую редакцию.</p></div><div id="mcPanel" role="tabpanel" aria-labelledby="mcTab" hidden><form id="mcForm"><div class="input-grid three"><label>CB текущего месяца<input type="number" id="mcCb" min="0" step="1" value="180" required></label><label>Tx предыдущего месяца<input type="number" id="mcTx" min="1" step="1" value="10000" required></label><label>Текущие tx (не в расчёте)<input type="number" id="mcCurrent" min="0" step="1" value="14000" disabled></label></div><button class="button primary" type="submit">Проверить условия</button><p class="form-error" id="mcError" role="alert"></p></form><div id="mcResult" class="scheme-result" aria-live="polite"></div><p class="rule-note">ECM: CTR = CB текущего месяца / транзакции предыдущего месяца × 10 000 bps. Для default: 180 bps = 1,8%, count ≥ 100.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section library" id="library" aria-labelledby="library-title">
+      <div class="section-heading"><p class="eyebrow">06 / Библиотека</p><h2 id="library-title">Общий язык и проверяемая база</h2><p>Термины для командной работы и первоисточники для проверки действующих требований.</p></div>
+      <section class="glossary" aria-labelledby="glossary-title"><div class="subsection-heading split"><div><p class="eyebrow">RU–EN glossary · 36</p><h3 id="glossary-title">Словарь</h3></div><label class="search-field"><span class="sr-only">Поиск по словарю</span><input id="glossarySearch" type="search" placeholder="Найти термин или определение…" autocomplete="off"><span aria-hidden="true">⌕</span></label></div><div class="glossary-count" id="glossaryCount"></div><dl class="glossary-list" id="glossaryList"></dl></section>
+      <section class="sources" id="sources" aria-labelledby="sources-title"><div class="subsection-heading split"><div><p class="eyebrow">16 первоисточников</p><h3 id="sources-title">Источники</h3></div><p>Дата проверки ссылок: 04.12.2026. Перед применением сверяйте действующую редакцию.</p></div><div class="source-filters" id="sourceFilters" aria-label="Фильтр источников"><button class="active" data-filter="all" type="button" aria-pressed="true">Все</button><button data-filter="Регуляторы" type="button" aria-pressed="false">Регуляторы</button><button data-filter="Карточные системы" type="button" aria-pressed="false">Карточные системы</button><button data-filter="Стандарты" type="button" aria-pressed="false">Стандарты</button><button data-filter="Вакансии" type="button" aria-pressed="false">Вакансии</button></div><div class="source-grid" id="sourceGrid"></div><aside class="disclaimer"><strong>Образовательный материал</strong><p>Требования зависят от лицензии и юрисдикции. Правила карточных систем меняются. Материалы не обещают трудоустройство и не заменяют внутренние процедуры.</p></aside></section>
+    </section>
+
+    <section class="section narrow final-cta"><p class="eyebrow">Продолжить практику</p><h2>Не угадывать риск.<br>Обосновывать решение.</h2><p>Начните с диагностического кейса или продолжите программу с последнего модуля.</p><div class="button-row"><a class="button primary" href="#simulator">Открыть тренажёр →</a><button class="button secondary" id="printProgress" type="button">Печать прогресса</button></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">A</span><span>ANTIFRAUD<small>Academy · iGaming</small></span></a><p>Учебная среда. Все кейсы и данные синтетические.<br>Материалы не обещают трудоустройство.</p><div><span>Редакция: 04.12.2026</span><span>Данные остаются в вашем браузере</span></div></footer>
+  <dialog class="module-dialog" id="moduleDialog" aria-labelledby="dialogTitle"><div class="dialog-head"><span class="eyebrow" id="dialogEyebrow"></span><button class="icon-button dialog-close" type="button" aria-label="Закрыть модуль">×</button></div><div id="dialogContent"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+  <script src="ui.js"></script>
+</body>
+</html>
